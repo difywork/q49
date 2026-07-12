@@ -1,0 +1,7 @@
+V382 – Praktická část: výraznější oprava pravé horní karty
+
+Změny:
+- pravá horní karta „Chybí mi část práce“: ilustrace posunuta citelně výše
+- ilustrace dále zmenšena, aby vznikla větší klidová mezera mezi vizuálem a textem
+- záře pod dílky ztlumena výrazněji
+- textový blok lehce posazen níže, aby se optická vzdálenost více srovnala s ostatními kartami

@@ -1,0 +1,6 @@
+V377 – Deadline sekce
+
+Změny:
+- odstraněna dělící čára mezi hero a sekcí „Pro každou situaci“
+- zmenšeny rádiusy karet v deadline sekci na ostřejší styl sladěný s hlavní balíčkovou stránkou
+- lehce sjednoceny rádiusy hlavních tlačítek v hero části deadline stránky

@@ -1,0 +1,25 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/balicky/prakticka-cast",
+      "destination": "/balicky/prakticka-cast/index.html"
+    },
+    {
+      "source": "/balicky/deadline",
+      "destination": "/balicky/deadline/index.html"
+    },
+    {
+      "source": "/balicky/ai",
+      "destination": "/balicky/ai/index.html"
+    },
+    {
+      "source": "/balicky/teorie",
+      "destination": "/balicky/teorie/index.html"
+    }
+  ]
+}

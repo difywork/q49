@@ -1,0 +1,6 @@
+V385 – Praktická část: výraznější vytažení levých ilustrací
+
+Změny:
+- levá spodní karta „Mám v tom zmatek“: ilustrace posunuta výrazně výše, aby mezi textem a ilustrací zůstala jen malá mezera
+- levá horní karta „Nemám nic“: ilustrace posunuta výše v rámci karty, při zachování velikosti a vycentrování
+- rozměry karet, texty ani ostatní prvky nebyly měněny

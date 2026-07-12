@@ -1,0 +1,7 @@
+V380 – Praktická část: další doladění pravé horní karty
+
+Změny:
+- pravá horní karta „Chybí mi část práce“: ilustrace posunuta ještě výše
+- ilustrace jemně zmenšena
+- spodní glow / světelná aura pod dílky dále ztlumena
+- v nadpisu vynuceno zalomení před „s tím pohnout“, aby nezůstávalo samotné „s“ na konci řádku

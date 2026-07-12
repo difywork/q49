@@ -1,0 +1,8 @@
+V386 – Oprava po upřesnění zadání
+
+Změny:
+- levá horní karta „Nemám nic“ vrácena do původní správné polohy
+- ponechány úpravy pouze u dvou zamýšlených karet:
+  - levá spodní „Mám v tom zmatek"
+  - pravá horní „Chybí mi část práce"
+- ostatní prvky beze změny

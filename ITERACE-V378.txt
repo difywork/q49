@@ -1,0 +1,7 @@
+V378 – Praktická část: dolní karty
+
+Změny:
+- odstraněny malé textové odkazy se šipkou ve 4 kartách sekce „Praktická část bez boje a bez krve“
+- levá horní karta: obrazový motiv posunut lehce výš pro větší mezeru od spodní hrany
+- pravá horní karta: spodní textový blok posunut níž ke spodní hraně a horní ilustrace zmenšena, aby nekolidovala s textem
+- pravá dolní a levá horní ponechány designově v původním směru, jen s jemnou korekcí rozestupů

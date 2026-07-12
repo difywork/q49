@@ -1,0 +1,8 @@
+V387 – Optické sjednocení ilustrací ve čtyřech spodních kartách
+
+Změny na desktopu:
+- levá spodní karta zůstala beze změny jako geometrická reference
+- ilustrace v levé horní kartě je mírně menší a posunutá nepatrně výše
+- ilustrace v pravé horní kartě je zmenšená a posunutá výše, aby měla odstup od horní hrany i od textu
+- ilustrace v pravé spodní kartě je jemně zvětšená a svisle vyvážená mezi horním okrajem a textem
+- rozměry karet, texty a ostatní prvky zůstaly beze změny

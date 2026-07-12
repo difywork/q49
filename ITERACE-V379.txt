@@ -1,0 +1,8 @@
+V379 – Praktická část: pravá horní karta, finální retuš
+
+Změny:
+- pravá horní karta „Chybí mi část práce“: ilustrace dále zmenšena a posunuta výš
+- zeslaben spodní glow / světelná aura pod ilustrací
+- hlavní nadpis jemně odlehčen v tloušťce
+- textový blok lehce vytažen výš pro vzdušnější spodní okraj
+- lehce zmenšena optická dominance vizuálu vůči textu

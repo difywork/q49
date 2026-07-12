@@ -1,0 +1,7 @@
+V383 – Praktická část: skutečné srovnání karet
+
+Změny:
+- pravá horní karta „Chybí mi část práce“: ilustrace posunuta výrazně výše a zmenšena, aby vznikla zřetelně větší mezera k textu
+- pravá horní karta: spodní glow / světelná aura dále výrazně ztlumena
+- levá spodní karta „Mám v tom zmatek“: spodní ilustrace posunuta výše a lehce zmenšena, aby neležela příliš nízko u spodní hrany
+- cílem je opticky sjednotit mezery mezi textem a obrazovou částí napříč kartami
